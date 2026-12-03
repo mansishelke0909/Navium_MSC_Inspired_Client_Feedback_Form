@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123b63">
+  <title>Navium Maritime | Client Feedback</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">N</div>
+      <div class="brand-copy"><strong>NAVIUM MARITIME</strong><span>CLIENT EXPERIENCE</span></div>
+      <div class="secure-note"><span class="secure-dot"></span> Feedback portal</div>
+    </header>
+
+    <main class="form-card">
+      <div class="hero">
+        <div class="eyebrow">YOUR EXPERIENCE · OUR IMPROVEMENT</div>
+        <h1>Client Feedback Form</h1>
+        <p>Your feedback matters. Help us continuously improve the quality, reliability and effectiveness of our services. Thank you for taking a moment to share your experience.</p>
+        <div class="meta-strip">
+          <span><small>DOCUMENT NO.</small><b>NM-Q-C-02</b></span>
+          <span><small>ISSUE NO.</small><b>00</b></span>
+          <span><small>ISSUE DATE</small><b>01.11.2026*</b></span>
+          <span><small>REVISION NO.</small><b>00</b></span>
+        </div>
+      </div>
+
+      <div class="progress-area">
+        <div class="progress-label"><span id="stepLabel">Step 1 of 4 · Client details</span><b id="progressPercent">25%</b></div>
+        <div class="progress-track"><div id="progressBar"></div></div>
+        <div class="step-dots" aria-label="Form progress">
+          <span class="active">01</span><span>02</span><span>03</span><span>04</span>
+        </div>
+      </div>
+
+      <form id="feedbackForm" novalidate>
+        <section class="form-step active" data-step="0">
+          <div class="section-heading"><span>A</span><div><h2>Client and assignment details</h2><p>Tell us a little about yourself and the assignment.</p></div></div>
+          <div class="field-grid">
+            <label class="field"><span>Name of respondent <i>*</i></span><input name="respondent" required placeholder="Enter your full name"></label>
+            <label class="field"><span>Designation</span><input name="designation" placeholder="Your job title"></label>
+            <label class="field"><span>Email address <i>*</i></span><input name="email" type="email" required placeholder="name@company.com"></label>
+            <label class="field"><span>Company name <i>*</i></span><input name="company" required placeholder="Your company"></label>
+            <label class="field"><span>Vessel name (if applicable)</span><input name="vessel" placeholder="Vessel name"></label>
+            <label class="field"><span>Project / reference number</span><input name="project" placeholder="Reference number"></label>
+            <label class="field full"><span>Attending surveyor / assigned representative</span><input name="representative" placeholder="Name of representative"></label>
+          </div>
+          <div class="hint"><span>✦</span> Fields marked with * are mandatory. Vessel name and project reference are optional where not applicable.</div>
+        </section>
+
+        <section class="form-step" data-step="1">
+          <div class="section-heading"><span>B</span><div><h2>Nature of service</h2><p>Select all services relevant to this feedback.</p></div></div>
+          <div class="choice-grid">
+            <label class="choice"><input type="checkbox" name="services" value="Marine Audits"><span class="fake-check"></span><span>Marine Audits</span></label>
+            <label class="choice"><input type="checkbox" name="services" value="Vessel Inspections"><span class="fake-check"></span><span>Vessel Inspections</span></label>
+            <label class="choice"><input type="checkbox" name="services" value="Inspection Attendance / Surveyor Deployment"><span class="fake-check"></span><span>Inspection Attendance / Surveyor Deployment</span></label>
+            <label class="choice"><input type="checkbox" name="services" value="Pre-Inspection / Inspection Preparation Services"><span class="fake-check"></span><span>Pre-Inspection / Inspection Preparation Services</span></label>
+            <label class="choice"><input type="checkbox" name="services" value="Remote Audits / Remote Technical Support"><span class="fake-check"></span><span>Remote Audits / Remote Technical Support</span></label>
+            <label class="choice"><input type="checkbox" name="services" value="Safety Management System (SMS) Consultancy"><span class="fake-check"></span><span>Safety Management System (SMS) Consultancy</span></label>
+            <label class="choice"><input type="checkbox" name="services" value="Training and Competency Development"><span class="fake-check"></span><span>Training and Competency Development</span></label>
+            <label class="choice"><input type="checkbox" name="services" value="Other"><span class="fake-check"></span><span>Other (please specify)</span></label>
+          </div>
+          <label class="field other-field" id="otherWrap"><span>Please specify other service</span><input name="otherService" id="otherService" placeholder="Describe the service"></label>
+        </section>
+
+        <section class="form-step" data-step="2">
+          <div class="section-heading"><span>C</span><div><h2>Client satisfaction rating</h2><p>Choose one rating for each applicable criterion.</p></div></div>
+          <div class="rating-legend">
+            <span class="poor">1 · Poor</span><span class="below">2 · Below expectations</span><span class="satisfactory">3 · Satisfactory</span><span class="good">4 · Good</span><span class="excellent">5 · Excellent</span><span class="na">N/A</span>
+          </div>
+          <div id="ratingRows" class="rating-list"></div>
+          <p class="rating-note">Select N/A if a criterion was not relevant or could not be assessed.</p>
+        </section>
+
+        <section class="form-step" data-step="3">
+          <div class="section-heading"><span>D</span><div><h2>Additional comments</h2><p>Your suggestions help us serve you better.</p></div></div>
+          <label class="field"><span>8. What aspects of our service did you particularly appreciate?</span><textarea name="appreciated" rows="4" placeholder="Share what went well..."></textarea></label>
+          <label class="field spaced"><span>9. What improvements would you recommend for future assignments?</span><textarea name="improvements" rows="4" placeholder="Tell us how we can improve..."></textarea></label>
+          <fieldset class="future-field"><legend>10. Would you consider engaging Navium Maritime for future services?</legend>
+            <div class="radio-row">
+              <label class="radio-choice"><input type="radio" name="future" value="Yes"><span>Yes</span></label>
+              <label class="radio-choice"><input type="radio" name="future" value="No"><span>No</span></label>
+              <label class="radio-choice"><input type="radio" name="future" value="Maybe"><span>Maybe</span></label>
+            </div>
+          </fieldset>
+          <div class="review-box"><div class="review-icon">✓</div><div><b>Almost there!</b><p>Review your answers before submitting. Your feedback will help us improve our services.</p></div></div>
+        </section>
+
+        <div class="error-message" id="errorMessage" role="alert" aria-live="polite"></div>
+        <div class="form-actions">
+          <button type="button" id="backBtn" class="btn btn-secondary" disabled>← Back</button>
+          <button type="button" id="nextBtn" class="btn btn-primary">Continue <span>→</span></button>
+          <button type="submit" id="submitBtn" class="btn btn-primary" hidden>Submit feedback <span>✓</span></button>
+        </div>
+      </form>
+      <div id="successPanel" class="success-panel" hidden>
+        <div class="success-animation">✓</div>
+        <div class="eyebrow">FEEDBACK RECEIVED</div>
+        <h2>Thank you for your feedback!</h2>
+        <p>Your time and input are appreciated. Your responses have been saved in this browser.</p>
+        <button id="downloadBtn" class="btn btn-primary" type="button">Download a copy <span>↓</span></button>
+        <button id="newResponseBtn" class="text-button" type="button">Submit another response</button>
+      </div>
+      <footer><span>© 2026 Navium Maritime</span><span>Thank you for helping us improve.</span></footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
